@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* ✅ REQUIRED for Tailwind v4 class-based dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+.ig-input {
+  height: 38px;
+  padding: 0 8px;
+  font-size: 12px;
+  border-radius: 2px;
+  border: 1px solid #dbdbdb;
+  background: #fafafa;
+  outline: none;
+}
+
+/* Instagram-like placeholder color */
+.ig-input::placeholder {
+  color: #8e8e8e;
+}
+
+.dark .ig-input {
+  background: #0f0f0f;
+  border-color: #3f3f3f;
+  color: white;
+}
+
+.ig-input:focus {
+  border-color: #a8a8a8;
+}
+
+.ig-logo-text {
+  font-family: 'Billabong', sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1;
+  color: #262626;
+  margin-bottom: 32px;
+}
+
+.dark .ig-logo-text {
+  color: white;
+}
+
